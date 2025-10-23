@@ -1,0 +1,25 @@
+﻿@model Unidad_3_Tarea.Models.ViewModels.EspeciesViewModel
+
+@{
+    Layout = "Layout";
+}
+@section seccion{
+        <div class="header-container">
+            <h1 class="logo"><a href="index.html"><b>Zoo</b>Planet</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="#">Clasificación</a>
+                        <ul>
+                        @foreach (var c in Model.Clases)
+                        {
+                            <li><a href="~/home/clase/@c.Nombre">@c.Nombre</a></li>
+
+                        }
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+}
